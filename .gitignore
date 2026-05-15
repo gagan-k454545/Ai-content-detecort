@@ -1,0 +1,8 @@
+.env.local
+.env
+node_modules/
+.next/
+python-service/venv/
+python-service/__pycache__/
+python-service/.env
+*.pyc
